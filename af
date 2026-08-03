@@ -1,0 +1,26 @@
+{
+  "targets": {
+    "tiktok": {
+      "daily_limit": 1,
+      "urls": [
+        "https://vt.tokopedia.com/t/ZS9hD1phVxWKS-Y10W7"
+      ]
+    },
+    "tokopedia": {
+      "daily_limit": 1,
+      "urls": [
+        "https://vt.tokopedia.com/t/ZS9hD1phVxWKS-Y10W7"
+      ]
+    },
+    "shopee": {
+      "daily_limit": 2,
+      "urls": [
+        "https://s.shopee.co.id/2LXBqZJlzg",
+        "https://s.shopee.co.id/1qavGRWgID",
+        "https://s.shopee.co.id/7KvroZ6jWH",
+        "https://s.shopee.co.id/40fPqRjTfR",
+        "https://s.shopee.co.id/9ANVzxYknr"
+      ]
+    }
+  }
+}
